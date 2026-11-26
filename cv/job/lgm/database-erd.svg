@@ -1,0 +1,90 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ERD diagram for LGM database">
+  <defs>
+    <style>
+      .title { font: 700 26px 'Segoe UI', Arial, sans-serif; fill: #1f2937; }
+      .label { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #111827; }
+      .small { font: 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .box { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; rx: 10; }
+      .box2 { fill: #eef6ff; stroke: #60a5fa; stroke-width: 1.5; rx: 10; }
+      .box3 { fill: #f0fdf4; stroke: #4ade80; stroke-width: 1.5; rx: 10; }
+      .line { stroke: #475569; stroke-width: 1.8; fill: none; }
+      .arrow { marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#475569" />
+    </marker>
+  </defs>
+
+  <text x="600" y="38" text-anchor="middle" class="title">LGM - Database structure</text>
+
+  <rect x="60" y="90" width="180" height="120" class="box2"/>
+  <text x="150" y="118" text-anchor="middle" class="label">Clients</text>
+  <text x="150" y="142" text-anchor="middle" class="small">id</text>
+  <text x="150" y="160" text-anchor="middle" class="small">title</text>
+  <text x="150" y="178" text-anchor="middle" class="small">city_id</text>
+
+  <rect x="330" y="90" width="200" height="120" class="box"/>
+  <text x="430" y="118" text-anchor="middle" class="label">Boards</text>
+  <text x="430" y="142" text-anchor="middle" class="small">id</text>
+  <text x="430" y="160" text-anchor="middle" class="small">client_id</text>
+  <text x="430" y="178" text-anchor="middle" class="small">city_id</text>
+  <text x="430" y="196" text-anchor="middle" class="small">type_id</text>
+
+  <rect x="620" y="90" width="210" height="120" class="box"/>
+  <text x="725" y="118" text-anchor="middle" class="label">Board Sides</text>
+  <text x="725" y="142" text-anchor="middle" class="small">id</text>
+  <text x="725" y="160" text-anchor="middle" class="small">board_id</text>
+  <text x="725" y="178" text-anchor="middle" class="small">title_id</text>
+  <text x="725" y="196" text-anchor="middle" class="small">material_id</text>
+
+  <rect x="910" y="90" width="180" height="120" class="box3"/>
+  <text x="1000" y="118" text-anchor="middle" class="label">Orders</text>
+  <text x="1000" y="142" text-anchor="middle" class="small">id</text>
+  <text x="1000" y="160" text-anchor="middle" class="small">contact_name</text>
+  <text x="1000" y="178" text-anchor="middle" class="small">phone</text>
+  <text x="1000" y="196" text-anchor="middle" class="small">created_at</text>
+
+  <rect x="150" y="310" width="200" height="130" class="box"/>
+  <text x="250" y="338" text-anchor="middle" class="label">Newspapers</text>
+  <text x="250" y="362" text-anchor="middle" class="small">id</text>
+  <text x="250" y="380" text-anchor="middle" class="small">client_id</text>
+  <text x="250" y="398" text-anchor="middle" class="small">city_id</text>
+  <text x="250" y="416" text-anchor="middle" class="small">title</text>
+
+  <rect x="430" y="310" width="200" height="130" class="box"/>
+  <text x="530" y="338" text-anchor="middle" class="label">Indoors</text>
+  <text x="530" y="362" text-anchor="middle" class="small">id</text>
+  <text x="530" y="380" text-anchor="middle" class="small">client_id</text>
+  <text x="530" y="398" text-anchor="middle" class="small">city_id</text>
+  <text x="530" y="416" text-anchor="middle" class="small">type_id</text>
+
+  <rect x="720" y="310" width="210" height="130" class="box"/>
+  <text x="825" y="338" text-anchor="middle" class="label">Orderable / Statistics</text>
+  <text x="825" y="362" text-anchor="middle" class="small">id</text>
+  <text x="825" y="380" text-anchor="middle" class="small">order_id</text>
+  <text x="825" y="398" text-anchor="middle" class="small">orderable_id</text>
+  <text x="825" y="416" text-anchor="middle" class="small">orderable_type</text>
+
+  <rect x="955" y="310" width="170" height="130" class="box3"/>
+  <text x="1040" y="338" text-anchor="middle" class="label">Users</text>
+  <text x="1040" y="362" text-anchor="middle" class="small">id</text>
+  <text x="1040" y="380" text-anchor="middle" class="small">name</text>
+  <text x="1040" y="398" text-anchor="middle" class="small">email</text>
+  <text x="1040" y="416" text-anchor="middle" class="small">role_id</text>
+
+  <path d="M 240 210 L 240 310" class="line arrow"/>
+  <path d="M 430 210 L 430 310" class="line arrow"/>
+  <path d="M 725 210 L 725 310" class="line arrow"/>
+  <path d="M 1000 210 L 1000 310" class="line arrow"/>
+
+  <path d="M 240 90 L 330 90" class="line arrow"/>
+  <path d="M 530 90 L 620 90" class="line arrow"/>
+  <path d="M 830 210 L 915 90" class="line arrow"/>
+
+  <path d="M 530 210 L 900 310" class="line arrow"/>
+  <path d="M 925 210 L 1040 310" class="line arrow"/>
+
+  <text x="290" y="80" text-anchor="middle" class="small">one-to-many</text>
+  <text x="590" y="80" text-anchor="middle" class="small">one-to-many</text>
+  <text x="930" y="250" text-anchor="middle" class="small">relation</text>
+</svg>
